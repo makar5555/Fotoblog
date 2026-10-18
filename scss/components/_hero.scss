@@ -5,12 +5,11 @@
 }
 
 .hero__list {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   row-gap: 130px;
-          column-gap: 62px;
+  column-gap: 62px;
   padding-bottom: 90px;
+  flex-wrap: wrap;
 }
 
 .hero__item {

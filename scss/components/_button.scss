@@ -1,0 +1,9 @@
+@use '../utils/variable' as *;
+.button {
+    font-size: 14px;
+    color: $article-text-color;
+    border: 1px $article-text-color solid;
+    padding: 20px 48px;
+    margin: 0 auto;
+    font-family: $main-font;
+}

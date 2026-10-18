@@ -1,6 +1,7 @@
+@use '../utils/variable' as *;
 body {
 	line-height: 1;
-	font-family: $main-font;
+	font-family: $main-font; // Not Working
 	font-size: 14px;
 	font-weight: 400;
 	background-color: $background-color;
@@ -8,6 +9,12 @@ body {
 }
 
 .container {
-	width: 908px;
+	max-width: 908px;
 	margin: 0 auto;
+}
+
+button{
+	display: block;
+	background-color: transparent;
+    cursor: pointer;
 }
